@@ -1,23 +1,28 @@
 Welcome to the test wiki!
-Exception Handling 
+# Exception Handling 
 
 The exception handling in java is one of the powerful mechanism to handle the runtime errors so that normal flow of the application can be maintained. Exception Handling is a mechanism to handle runtime errors such as ClassNotFound, IO, SQL, Remote etc.
+
 In java, exception is an event that disrupts the normal flow of the program. It is an object which is thrown at runtime.
 Types of Exception
+
 There are mainly two types of exceptions: checked and unchecked where error is considered as unchecked exception. The sun microsystem says there are three types of exceptions:
 1.Checked Exception
 2.Unchecked Exception
 3.Error
 
 Difference between checked and unchecked exceptions
-1) Checked Exception
+## 1) Checked Exception
 The classes that extend Throwable class except RuntimeException and Error are known as checked exceptions e.g.IOException, SQLException etc. Checked exceptions are occured at compile-time.
-2) Unchecked Exception
+## 2) Unchecked Exception
 The classes that extend RuntimeException are known as unchecked exceptions e.g. ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException etc. Unchecked exceptions are not occured at compile-time rather they are checked at runtime.
-3) Error
+## 3) Error
 Error is irrecoverable e.g. OutOfMemoryError, VirtualMachineError, AssertionError etc.
+
 Java Exception Handling Keywords
+
 There are 5 keywords used in java exception handling.
+
 1.try
 2.catch
 3.finally
