@@ -1,1 +1,2 @@
-Receative Programming
+- Asynchronous / Non Blocking 
+- Data flow as an Event/Message Driven System
