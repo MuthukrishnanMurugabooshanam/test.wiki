@@ -1,1 +1,2 @@
-# Apache Kafka is an open-source distributed event streaming platform
+# Apache Kafka is an open-source distributed event streaming platform.
+
