@@ -3,3 +3,6 @@ Java Heap space is used by java runtime to allocate memory to Objects and JRE cl
 
 ### Java Stack memory :
 Java Stack memory is used for the execution of a thread. They contain method-specific values that are short-lived and references to other objects in the heap that is getting referred from the method. Stack memory is always referenced in LIFO (Last-In-First-Out) order. Whenever a method is invoked, a new block is created in the stack memory for the method to hold local primitive values and reference to other objects in the method. As soon as the method ends, the block becomes unused and becomes available for the next method. Stack memory size is very less compared to Heap memory.
+
+https://www.digitalocean.com/community/tutorials/java-heap-space-vs-stack-memory
+
