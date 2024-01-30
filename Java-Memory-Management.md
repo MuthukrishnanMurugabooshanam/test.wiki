@@ -26,7 +26,7 @@ where <NNN> is the minimum percentage of class metadata capacity free after a GC
 where <NNN> is the maximum percentage of class metadata capacity free after a GC to avoid a reduction in the amount of space (high-water-mark) allocated for class metadata that will induce a garbage collection.
 By default class metadata allocation is only limited by the amount of available native memory. We can use the new option MaxMetaspaceSize to limit the amount of native memory used for the class metadata. It is analogous to MaxPermSize. A garbage collection is induced to collect the dead classloaders and classes when the class metadata usage reaches MetaspaceSize (12Mbytes on the 32bit client VM and 16Mbytes on the 32bit server VM with larger sizes on the 64bit VMs). Set MetaspaceSize to a higher value to delay the induced garbage collections. After an induced garbage collection, the class metadata usage needed to induce the next garbage collection may be increased.
 
-
-![image](https://github.com/MuthukrishnanMurugabooshanam/test/assets/88773528/791eeddd-5a65-4d9c-a5d3-c3750924d7db)
+### Memory Model:
+https://www.digitalocean.com/community/tutorials/java-jvm-memory-model-memory-management-in-java
 
 
